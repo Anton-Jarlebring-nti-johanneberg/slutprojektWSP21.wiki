@@ -1,3 +1,6 @@
 Welcome to the slutprojektWSP21 wiki!
 
 Jag är lite osäker på vad jag ska skriva här men nu finns wikin iallafall.
+
+Vecka 9
+Jag uppdaterade framförallt min databas genom att lägga in ny data och uppdatera strukturen. JAg gjorde även en ny sida, /items, som i nuläget visar ett föremåls namn och egenskaper. Vet inte hur jag ska visa bilderna än. 
