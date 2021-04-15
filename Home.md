@@ -7,3 +7,6 @@ Jag uppdaterade framförallt min databas genom att lägga in ny data och uppdate
 
 Vecka 11
 Jag skapade min sida "/builds" och har kopplat den till databasen. Nu måste jag undersöka det värdet som hämtas från min databas "buildContent" och koppla det till "itemId" och sedan visa innehållet. 
+
+Vecka 15
+Fukuserade på fysikprovet under lektionen istället.
