@@ -12,4 +12,5 @@ Vecka 15
 Fokuserade på fysikprovet under lektionen istället.
 
 Vecka 16
-Gjorde så att inloggningen kopplas till rätt/ett ID när man loggar in. Nu displayas även rätt "builds".
+Torsdag: Gjorde så att inloggningen kopplas till rätt/ett ID när man loggar in. Nu displayas även rätt "builds".
+Söndag: Nu visas mer info på "builds" sidan. Jag har fåbörjat funktionen för att lägga till "builds".
